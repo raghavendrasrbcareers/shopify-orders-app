@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/01415f90-cbb6-4e56-aefd-7d98e3ca03b7/resourceGroups/rg-Bighaat-dev/providers/Microsoft.Web/sites/ShopifyWorker",
+    "appService.deploySubpath": "publish"
+}
