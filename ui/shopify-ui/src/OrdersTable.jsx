@@ -34,7 +34,7 @@ export default function OrdersTable() {
 
   useEffect(() => {
     fetch(
-      "https://shopifywebhookapi-hwbacebnbgepc5ct.centralindia-01.azurewebsites.net/api/orders"
+      "https://shopifywebhookapi-hwbacebnbgepc5ct.centralindia-01.azurewebsites.net/api/orders?page=1&pageSize=1000"
     )
       .then((res) => res.json())
       .then((data) => {
